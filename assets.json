@@ -1,0 +1,44 @@
+{
+  "small/config.json": {
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+    "size": 2370,
+    "sha": null,
+    "git": "e5047537059bd8f182d9ca64c470201585015187"
+  },
+  "small/model.bin": {
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+    "size": 483546902,
+    "sha": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "git": "504a7fe023f19460564a623887a9f77ea53ac708"
+  },
+  "small/tokenizer.json": {
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+    "size": 2203239,
+    "sha": null,
+    "git": "7818adb6de9fa3064d3ff81226fdd675be1f6344"
+  },
+  "small/vocabulary.txt": {
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+    "size": 459861,
+    "sha": null,
+    "git": "c9074644d9d1205686f16d411564729461324b75"
+  },
+  "en/MODEL_CARD": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/en/en_US/lessac/medium/MODEL_CARD",
+    "size": 351,
+    "sha": null,
+    "git": "c0b9a3d60eb5b2e852aedb2a806031f85d02d40b"
+  },
+  "en/en_US-lessac-medium.onnx": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+    "size": 63201294,
+    "sha": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f",
+    "git": "96c54a44122cdf5bc67d5d2cb24e2979dec53f93"
+  },
+  "en/en_US-lessac-medium.onnx.json": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c6f97394e50f7b497d4c739188a49a0f1b532767/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
+    "size": 4885,
+    "sha": null,
+    "git": "c67cea2c9a7a6501d89f7b2cdff411bc49e54a28"
+  }
+}
